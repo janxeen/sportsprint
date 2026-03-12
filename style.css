@@ -1,0 +1,269 @@
+/* ===== GENERAL BODY STYLE ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.7;
+}
+
+
+/* ===== HEADER ===== */
+
+header {
+    background: linear-gradient(to right, #1f3c88, #1a1a1a);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* ===== LOGO STYLE ===== */
+header img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid black;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+
+header img:hover {
+    transform: scale(1.05);
+}
+}
+
+
+/* ===== NAVIGATION MENU ===== */
+nav {
+    background-color: #333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li a {
+    display: block;
+    padding: 18px 25px;
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+
+nav ul li a:hover {
+    color: 1f3c88;
+    border-bottom: 3px solid #1f3c88;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+/* ===== CONTENT LAYOUT ===== */
+
+section {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+article {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    max-width: 900px;
+    width: 100%;
+}
+
+/* ===== RESPONSIVE IMAGES ===== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== HEADINGS ===== */
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #1f3c88;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #333;
+}
+
+
+/* ===== PARAGRAPH STYLE ===== */
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+/* ===== SERVICES LIST ===== */
+
+ul {
+    padding-left: 20px;
+}
+
+
+/* ===== FORM STYLE ===== */
+
+form {
+    margin-top: 15px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+/* Submit Button */
+
+button {
+    background-color: #1f3c88;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #162d63;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    background-color: #1f3c88;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+#contact address {
+    font-style: normal;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* On larger screens, show sections side-by-side (for pages with multiple sections) */
+@media (min-width: 992px) {
+    main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    section {
+        flex: 0 0 48%;   /* Two columns */
+    }
+}
+
+/* ============================= */
+/* TABLET VIEW */
+/* ============================= */
+@media (max-width: 991px) and (min-width: 601px) {
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav ul li a {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    section {
+        padding: 25px;
+    }
+}
+
+/* ============================= */
+/* MOBILE VIEW */
+/* ============================= */
+@media (max-width: 600px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+        letter-spacing: 1px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    header img {
+        width: 140px;
+        height: 140px;
+    }
+
+    /* Navigation becomes vertical */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+    }
+
+    main {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 20px;
+    }
+}
+
